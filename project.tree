@@ -1,0 +1,723 @@
+├── .env.local
+├── .gitignore
+├── .next
+│  ├── app-build-manifest.json
+│  ├── build
+│  │  └── chunks
+│  │    ├── [root-of-the-server]__6bd44207._.js
+│  │    ├── [root-of-the-server]__6bd44207._.js.map
+│  │    ├── [root-of-the-server]__7848004f._.js
+│  │    ├── [root-of-the-server]__7848004f._.js.map
+│  │    ├── [turbopack-node]_transforms_postcss_ts_458cac8e._.js
+│  │    ├── [turbopack-node]_transforms_postcss_ts_458cac8e._.js.map
+│  │    ├── [turbopack]_runtime.js
+│  │    ├── [turbopack]_runtime.js.map
+│  │    ├── cd692_cc661265._.js
+│  │    └── cd692_cc661265._.js.map
+│  ├── build-manifest.json
+│  ├── cache
+│  │  ├── .rscinfo
+│  │  ├── chrome-devtools-workspace-uuid
+│  │  └── next-devtools-config.json
+│  ├── fallback-build-manifest.json
+│  ├── package.json
+│  ├── postcss.js
+│  ├── postcss.js.map
+│  ├── prerender-manifest.json
+│  ├── routes-manifest.json
+│  ├── server
+│  │  ├── app
+│  │  │  ├── _not-found
+│  │  │  │  ├── page
+│  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  ├── next-font-manifest.json
+│  │  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  ├── page_client-reference-manifest.js
+│  │  │  │  ├── page.js
+│  │  │  │  └── page.js.map
+│  │  │  ├── admin
+│  │  │  │  ├── assign-task
+│  │  │  │  │  ├── page
+│  │  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  │  ├── next-font-manifest.json
+│  │  │  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  │  ├── page_client-reference-manifest.js
+│  │  │  │  │  ├── page.js
+│  │  │  │  │  └── page.js.map
+│  │  │  │  ├── page
+│  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  ├── next-font-manifest.json
+│  │  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  ├── page_client-reference-manifest.js
+│  │  │  │  ├── page.js
+│  │  │  │  ├── page.js.map
+│  │  │  │  ├── residents
+│  │  │  │  │  ├── page
+│  │  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  │  ├── next-font-manifest.json
+│  │  │  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  │  ├── page_client-reference-manifest.js
+│  │  │  │  │  ├── page.js
+│  │  │  │  │  └── page.js.map
+│  │  │  │  └── staff
+│  │  │  │    ├── page
+│  │  │  │    │  ├── app-build-manifest.json
+│  │  │  │    │  ├── app-paths-manifest.json
+│  │  │  │    │  ├── build-manifest.json
+│  │  │  │    │  ├── next-font-manifest.json
+│  │  │  │    │  ├── react-loadable-manifest.json
+│  │  │  │    │  └── server-reference-manifest.json
+│  │  │  │    ├── page_client-reference-manifest.js
+│  │  │  │    ├── page.js
+│  │  │  │    └── page.js.map
+│  │  │  ├── api
+│  │  │  │  ├── createStaff
+│  │  │  │  │  ├── route
+│  │  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  │  ├── route_client-reference-manifest.js
+│  │  │  │  │  ├── route.js
+│  │  │  │  │  └── route.js.map
+│  │  │  │  └── deleteStaff
+│  │  │  │    ├── route
+│  │  │  │    │  ├── app-build-manifest.json
+│  │  │  │    │  ├── app-paths-manifest.json
+│  │  │  │    │  ├── build-manifest.json
+│  │  │  │    │  └── server-reference-manifest.json
+│  │  │  │    ├── route_client-reference-manifest.js
+│  │  │  │    ├── route.js
+│  │  │  │    └── route.js.map
+│  │  │  ├── favicon.ico
+│  │  │  │  ├── route
+│  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  └── build-manifest.json
+│  │  │  │  ├── route.js
+│  │  │  │  └── route.js.map
+│  │  │  ├── login
+│  │  │  │  ├── page
+│  │  │  │  │  ├── app-build-manifest.json
+│  │  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  │  ├── build-manifest.json
+│  │  │  │  │  ├── next-font-manifest.json
+│  │  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  │  └── server-reference-manifest.json
+│  │  │  │  ├── page_client-reference-manifest.js
+│  │  │  │  ├── page.js
+│  │  │  │  └── page.js.map
+│  │  │  ├── page
+│  │  │  │  ├── app-build-manifest.json
+│  │  │  │  ├── app-paths-manifest.json
+│  │  │  │  ├── build-manifest.json
+│  │  │  │  ├── next-font-manifest.json
+│  │  │  │  ├── react-loadable-manifest.json
+│  │  │  │  └── server-reference-manifest.json
+│  │  │  ├── page_client-reference-manifest.js
+│  │  │  ├── page.js
+│  │  │  ├── page.js.map
+│  │  │  └── staff
+│  │  │    └── tasks
+│  │  │      ├── page
+│  │  │      │  ├── app-build-manifest.json
+│  │  │      │  ├── app-paths-manifest.json
+│  │  │      │  ├── build-manifest.json
+│  │  │      │  ├── next-font-manifest.json
+│  │  │      │  ├── react-loadable-manifest.json
+│  │  │      │  └── server-reference-manifest.json
+│  │  │      ├── page_client-reference-manifest.js
+│  │  │      ├── page.js
+│  │  │      └── page.js.map
+│  │  ├── app-paths-manifest.json
+│  │  ├── chunks
+│  │  │  ├── [root-of-the-server]__0150f303._.js
+│  │  │  ├── [root-of-the-server]__0150f303._.js.map
+│  │  │  ├── [root-of-the-server]__09b3a99e._.js
+│  │  │  ├── [root-of-the-server]__09b3a99e._.js.map
+│  │  │  ├── [root-of-the-server]__0f75c96b._.js
+│  │  │  ├── [root-of-the-server]__0f75c96b._.js.map
+│  │  │  ├── [root-of-the-server]__31d5c46f._.js
+│  │  │  ├── [root-of-the-server]__31d5c46f._.js.map
+│  │  │  ├── [root-of-the-server]__9ab02f8d._.js
+│  │  │  ├── [root-of-the-server]__9ab02f8d._.js.map
+│  │  │  ├── [root-of-the-server]__e5dc531f._.js
+│  │  │  ├── [root-of-the-server]__e5dc531f._.js.map
+│  │  │  ├── [root-of-the-server]__ea000ef1._.js
+│  │  │  ├── [root-of-the-server]__ea000ef1._.js.map
+│  │  │  ├── [turbopack]_runtime.js
+│  │  │  ├── [turbopack]_runtime.js.map
+│  │  │  ├── cd692_@opentelemetry_api_build_esm_789de4df._.js
+│  │  │  ├── cd692_@opentelemetry_api_build_esm_789de4df._.js.map
+│  │  │  ├── cd692_dcfeca1e._.js
+│  │  │  ├── cd692_dcfeca1e._.js.map
+│  │  │  ├── cd692_next_72485f03._.js
+│  │  │  ├── cd692_next_72485f03._.js.map
+│  │  │  ├── cd692_next_a20e7bb9._.js
+│  │  │  ├── cd692_next_a20e7bb9._.js.map
+│  │  │  ├── cd692_nodemailer_e1e6d15d._.js
+│  │  │  ├── cd692_nodemailer_e1e6d15d._.js.map
+│  │  │  └── ssr
+│  │  │    ├── [externals]_next_dist_compiled_next-server_app-page-turbo_runtime_dev_062c5159.js
+│  │  │    ├── [externals]_next_dist_compiled_next-server_app-page-turbo_runtime_dev_062c5159.js.map
+│  │  │    ├── [externals]_next_dist_shared_lib_no-fallback-error_external_59b92b38.js
+│  │  │    ├── [externals]_next_dist_shared_lib_no-fallback-error_external_59b92b38.js.map
+│  │  │    ├── [root-of-the-server]__031ad733._.js
+│  │  │    ├── [root-of-the-server]__031ad733._.js.map
+│  │  │    ├── [root-of-the-server]__06736693._.js
+│  │  │    ├── [root-of-the-server]__06736693._.js.map
+│  │  │    ├── [root-of-the-server]__14aee167._.js
+│  │  │    ├── [root-of-the-server]__14aee167._.js.map
+│  │  │    ├── [root-of-the-server]__227ba8a5._.js
+│  │  │    ├── [root-of-the-server]__227ba8a5._.js.map
+│  │  │    ├── [root-of-the-server]__3a74ec05._.js
+│  │  │    ├── [root-of-the-server]__3a74ec05._.js.map
+│  │  │    ├── [root-of-the-server]__48503828._.js
+│  │  │    ├── [root-of-the-server]__48503828._.js.map
+│  │  │    ├── [root-of-the-server]__4adcb2da._.js
+│  │  │    ├── [root-of-the-server]__4adcb2da._.js.map
+│  │  │    ├── [root-of-the-server]__5393492b._.js
+│  │  │    ├── [root-of-the-server]__5393492b._.js.map
+│  │  │    ├── [root-of-the-server]__55cebe68._.js
+│  │  │    ├── [root-of-the-server]__55cebe68._.js.map
+│  │  │    ├── [root-of-the-server]__68a2d67a._.js
+│  │  │    ├── [root-of-the-server]__68a2d67a._.js.map
+│  │  │    ├── [root-of-the-server]__6ac83949._.js
+│  │  │    ├── [root-of-the-server]__6ac83949._.js.map
+│  │  │    ├── [root-of-the-server]__7a95d40d._.js
+│  │  │    ├── [root-of-the-server]__7a95d40d._.js.map
+│  │  │    ├── [root-of-the-server]__7e24103a._.js
+│  │  │    ├── [root-of-the-server]__7e24103a._.js.map
+│  │  │    ├── [root-of-the-server]__7f148858._.js
+│  │  │    ├── [root-of-the-server]__7f148858._.js.map
+│  │  │    ├── [root-of-the-server]__864ab248._.js
+│  │  │    ├── [root-of-the-server]__864ab248._.js.map
+│  │  │    ├── [root-of-the-server]__8de8c6c1._.js
+│  │  │    ├── [root-of-the-server]__8de8c6c1._.js.map
+│  │  │    ├── [root-of-the-server]__908b14f3._.js
+│  │  │    ├── [root-of-the-server]__908b14f3._.js.map
+│  │  │    ├── [root-of-the-server]__944d9e2a._.js
+│  │  │    ├── [root-of-the-server]__944d9e2a._.js.map
+│  │  │    ├── [root-of-the-server]__97226bb7._.js
+│  │  │    ├── [root-of-the-server]__97226bb7._.js.map
+│  │  │    ├── [root-of-the-server]__a40c4ff6._.js
+│  │  │    ├── [root-of-the-server]__a40c4ff6._.js.map
+│  │  │    ├── [root-of-the-server]__a95748ca._.js
+│  │  │    ├── [root-of-the-server]__a95748ca._.js.map
+│  │  │    ├── [root-of-the-server]__b3d5bd71._.js
+│  │  │    ├── [root-of-the-server]__b3d5bd71._.js.map
+│  │  │    ├── [root-of-the-server]__c1d17c94._.js
+│  │  │    ├── [root-of-the-server]__c1d17c94._.js.map
+│  │  │    ├── [root-of-the-server]__c80f7c8f._.js
+│  │  │    ├── [root-of-the-server]__c80f7c8f._.js.map
+│  │  │    ├── [root-of-the-server]__d37a2ef8._.js
+│  │  │    ├── [root-of-the-server]__d37a2ef8._.js.map
+│  │  │    ├── [root-of-the-server]__e3c1e2e2._.js
+│  │  │    ├── [root-of-the-server]__e3c1e2e2._.js.map
+│  │  │    ├── [root-of-the-server]__e6a4d965._.js
+│  │  │    ├── [root-of-the-server]__e6a4d965._.js.map
+│  │  │    ├── [root-of-the-server]__e8a2741f._.js
+│  │  │    ├── [root-of-the-server]__e8a2741f._.js.map
+│  │  │    ├── [root-of-the-server]__f788b596._.js
+│  │  │    ├── [root-of-the-server]__f788b596._.js.map
+│  │  │    ├── [root-of-the-server]__fa248b9f._.js
+│  │  │    ├── [root-of-the-server]__fa248b9f._.js.map
+│  │  │    ├── [root-of-the-server]__fb362e72._.js
+│  │  │    ├── [root-of-the-server]__fb362e72._.js.map
+│  │  │    ├── [root-of-the-server]__fdd73661._.js
+│  │  │    ├── [root-of-the-server]__fdd73661._.js.map
+│  │  │    ├── [root-of-the-server]__fe8f8f87._.js
+│  │  │    ├── [root-of-the-server]__fe8f8f87._.js.map
+│  │  │    ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_818f0fdf._.js
+│  │  │    ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_818f0fdf._.js.map
+│  │  │    ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_89c5f8e8._.js
+│  │  │    ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_89c5f8e8._.js.map
+│  │  │    ├── [turbopack]_runtime.js
+│  │  │    ├── [turbopack]_runtime.js.map
+│  │  │    ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_layout_tsx_b9d8f653._.js
+│  │  │    ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_layout_tsx_b9d8f653._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_11ed7292._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_11ed7292._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_2bbaf995._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_2bbaf995._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_c60cfed5._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_c60cfed5._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_6dc8fadb._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_6dc8fadb._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_e392ddf0._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_e392ddf0._.js.map
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_6072afba._.js
+│  │  │    ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_6072afba._.js.map
+│  │  │    ├── cd692_@firebase_auth_dist_node-esm_3c7a44b2._.js
+│  │  │    ├── cd692_@firebase_auth_dist_node-esm_3c7a44b2._.js.map
+│  │  │    ├── cd692_@firebase_firestore_dist_index_node_mjs_650337f9._.js
+│  │  │    ├── cd692_@firebase_firestore_dist_index_node_mjs_650337f9._.js.map
+│  │  │    ├── cd692_@grpc_grpc-js_7e57571f._.js
+│  │  │    ├── cd692_@grpc_grpc-js_7e57571f._.js.map
+│  │  │    ├── cd692_0afa6a48._.js
+│  │  │    ├── cd692_0afa6a48._.js.map
+│  │  │    ├── cd692_0b383206._.js
+│  │  │    ├── cd692_0b383206._.js.map
+│  │  │    ├── cd692_0d44550d._.js
+│  │  │    ├── cd692_0d44550d._.js.map
+│  │  │    ├── cd692_16eb2133._.js
+│  │  │    ├── cd692_16eb2133._.js.map
+│  │  │    ├── cd692_262c1eac._.js
+│  │  │    ├── cd692_262c1eac._.js.map
+│  │  │    ├── cd692_28fce648._.js
+│  │  │    ├── cd692_28fce648._.js.map
+│  │  │    ├── cd692_448764e9._.js
+│  │  │    ├── cd692_448764e9._.js.map
+│  │  │    ├── cd692_44cf5038._.js
+│  │  │    ├── cd692_44cf5038._.js.map
+│  │  │    ├── cd692_45899682._.js
+│  │  │    ├── cd692_45899682._.js.map
+│  │  │    ├── cd692_50e2fb9b._.js
+│  │  │    ├── cd692_50e2fb9b._.js.map
+│  │  │    ├── cd692_54b5c1b5._.js
+│  │  │    ├── cd692_54b5c1b5._.js.map
+│  │  │    ├── cd692_60250bcb._.js
+│  │  │    ├── cd692_60250bcb._.js.map
+│  │  │    ├── cd692_74c81a22._.js
+│  │  │    ├── cd692_74c81a22._.js.map
+│  │  │    ├── cd692_78db0f9d._.js
+│  │  │    ├── cd692_78db0f9d._.js.map
+│  │  │    ├── cd692_8abdffda._.js
+│  │  │    ├── cd692_8abdffda._.js.map
+│  │  │    ├── cd692_988d9228._.js
+│  │  │    ├── cd692_988d9228._.js.map
+│  │  │    ├── cd692_9f68419e._.js
+│  │  │    ├── cd692_9f68419e._.js.map
+│  │  │    ├── cd692_a360d7a7._.js
+│  │  │    ├── cd692_a360d7a7._.js.map
+│  │  │    ├── cd692_ae3914df._.js
+│  │  │    ├── cd692_ae3914df._.js.map
+│  │  │    ├── cd692_bbef7b6d._.js
+│  │  │    ├── cd692_bbef7b6d._.js.map
+│  │  │    ├── cd692_ce14e933._.js
+│  │  │    ├── cd692_ce14e933._.js.map
+│  │  │    ├── cd692_d29add7e._.js
+│  │  │    ├── cd692_d29add7e._.js.map
+│  │  │    ├── cd692_d927756f._.js
+│  │  │    ├── cd692_d927756f._.js.map
+│  │  │    ├── cd692_e4a35fd8._.js
+│  │  │    ├── cd692_e4a35fd8._.js.map
+│  │  │    ├── cd692_eb810edb._.js
+│  │  │    ├── cd692_eb810edb._.js.map
+│  │  │    ├── cd692_f2b2c531._.js
+│  │  │    ├── cd692_f2b2c531._.js.map
+│  │  │    ├── cd692_fe5ad1fa._.js
+│  │  │    ├── cd692_fe5ad1fa._.js.map
+│  │  │    ├── cd692_lucide-react_dist_esm_65aeaa91._.js
+│  │  │    ├── cd692_lucide-react_dist_esm_65aeaa91._.js.map
+│  │  │    ├── cd692_lucide-react_dist_esm_a202ad02._.js
+│  │  │    ├── cd692_lucide-react_dist_esm_a202ad02._.js.map
+│  │  │    ├── cd692_lucide-react_dist_esm_icons_8046eae3._.js
+│  │  │    ├── cd692_lucide-react_dist_esm_icons_8046eae3._.js.map
+│  │  │    ├── cd692_lucide-react_dist_esm_icons_e73d52cb._.js
+│  │  │    ├── cd692_lucide-react_dist_esm_icons_e73d52cb._.js.map
+│  │  │    ├── cd692_next_89be7152._.js
+│  │  │    ├── cd692_next_89be7152._.js.map
+│  │  │    ├── cd692_next_d4384fe5._.js
+│  │  │    ├── cd692_next_d4384fe5._.js.map
+│  │  │    ├── cd692_next_dist_0840be62._.js
+│  │  │    ├── cd692_next_dist_0840be62._.js.map
+│  │  │    ├── cd692_next_dist_13db4bc8._.js
+│  │  │    ├── cd692_next_dist_13db4bc8._.js.map
+│  │  │    ├── cd692_next_dist_1475cb8f._.js
+│  │  │    ├── cd692_next_dist_1475cb8f._.js.map
+│  │  │    ├── cd692_next_dist_28e6779f._.js
+│  │  │    ├── cd692_next_dist_28e6779f._.js.map
+│  │  │    ├── cd692_next_dist_3456a62a._.js
+│  │  │    ├── cd692_next_dist_3456a62a._.js.map
+│  │  │    ├── cd692_next_dist_45be7b48._.js
+│  │  │    ├── cd692_next_dist_45be7b48._.js.map
+│  │  │    ├── cd692_next_dist_72527609._.js
+│  │  │    ├── cd692_next_dist_72527609._.js.map
+│  │  │    ├── cd692_next_dist_77783560._.js
+│  │  │    ├── cd692_next_dist_77783560._.js.map
+│  │  │    ├── cd692_next_dist_7ccc3f39._.js
+│  │  │    ├── cd692_next_dist_7ccc3f39._.js.map
+│  │  │    ├── cd692_next_dist_826a74eb._.js
+│  │  │    ├── cd692_next_dist_826a74eb._.js.map
+│  │  │    ├── cd692_next_dist_9f6869e0._.js
+│  │  │    ├── cd692_next_dist_9f6869e0._.js.map
+│  │  │    ├── cd692_next_dist_b16b51dc._.js
+│  │  │    ├── cd692_next_dist_b16b51dc._.js.map
+│  │  │    ├── cd692_next_dist_b55e37e6._.js
+│  │  │    ├── cd692_next_dist_b55e37e6._.js.map
+│  │  │    ├── cd692_next_dist_cf615e86._.js
+│  │  │    ├── cd692_next_dist_cf615e86._.js.map
+│  │  │    ├── cd692_next_dist_client_components_6bef80f7._.js
+│  │  │    ├── cd692_next_dist_client_components_6bef80f7._.js.map
+│  │  │    ├── cd692_next_dist_client_components_builtin_forbidden_4f5a0625.js
+│  │  │    ├── cd692_next_dist_client_components_builtin_forbidden_4f5a0625.js.map
+│  │  │    ├── cd692_next_dist_client_components_builtin_global-error_4a3d0926.js
+│  │  │    ├── cd692_next_dist_client_components_builtin_global-error_4a3d0926.js.map
+│  │  │    ├── cd692_next_dist_client_components_builtin_unauthorized_db600229.js
+│  │  │    ├── cd692_next_dist_client_components_builtin_unauthorized_db600229.js.map
+│  │  │    ├── cd692_next_dist_client_components_cc4e931a._.js
+│  │  │    ├── cd692_next_dist_client_components_cc4e931a._.js.map
+│  │  │    ├── cd692_next_dist_compiled_next-devtools_index_bab7f099.js
+│  │  │    ├── cd692_next_dist_compiled_next-devtools_index_bab7f099.js.map
+│  │  │    ├── cd692_next_dist_dcca722f._.js
+│  │  │    ├── cd692_next_dist_dcca722f._.js.map
+│  │  │    ├── cd692_next_dist_esm_9eb44ee6._.js
+│  │  │    ├── cd692_next_dist_esm_9eb44ee6._.js.map
+│  │  │    ├── cd692_next_dist_f1f4c682._.js
+│  │  │    ├── cd692_next_dist_f1f4c682._.js.map
+│  │  │    ├── cd692_next_dist_f7059a86._.js
+│  │  │    ├── cd692_next_dist_f7059a86._.js.map
+│  │  │    ├── cd692_next_dist_fd7b9d4b._.js
+│  │  │    ├── cd692_next_dist_fd7b9d4b._.js.map
+│  │  │    ├── cd692_next_dist_server_route-modules_app-page_c2c64cc3._.js
+│  │  │    ├── cd692_next_dist_server_route-modules_app-page_c2c64cc3._.js.map
+│  │  │    ├── cd692_next_navigation_b588b595.js
+│  │  │    ├── cd692_next_navigation_b588b595.js.map
+│  │  │    ├── cd692_protobufjs_e52ddaad._.js
+│  │  │    ├── cd692_protobufjs_e52ddaad._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_1ec24eac._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_1ec24eac._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_4286f88a._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_4286f88a._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_6424e268._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_6424e268._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_ce47969f._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_ce47969f._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_07e75051._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_07e75051._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_1b55eb7b._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_1b55eb7b._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_5d4f20d2._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_5d4f20d2._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_7b2adf1c._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_7b2adf1c._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_a64330bc._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_a64330bc._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_0e44467a._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_0e44467a._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_19cd7a62._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_19cd7a62._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_bceb3466._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_bceb3466._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_c76ac7d9._.js
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_c76ac7d9._.js.map
+│  │  │    ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_fec2591b._.js
+│  │  │    └── Downloads_Source Code_Apartment_Management_System_web-admin_src_fec2591b._.js.map
+│  │  ├── interception-route-rewrite-manifest.js
+│  │  ├── middleware-build-manifest.js
+│  │  ├── middleware-manifest.json
+│  │  ├── next-font-manifest.js
+│  │  ├── next-font-manifest.json
+│  │  ├── pages
+│  │  │  ├── _app
+│  │  │  │  ├── build-manifest.json
+│  │  │  │  ├── client-build-manifest.json
+│  │  │  │  ├── next-font-manifest.json
+│  │  │  │  ├── pages-manifest.json
+│  │  │  │  └── react-loadable-manifest.json
+│  │  │  ├── _app.js
+│  │  │  ├── _app.js.map
+│  │  │  ├── _document
+│  │  │  │  ├── next-font-manifest.json
+│  │  │  │  ├── pages-manifest.json
+│  │  │  │  └── react-loadable-manifest.json
+│  │  │  ├── _document.js
+│  │  │  ├── _document.js.map
+│  │  │  ├── _error
+│  │  │  │  ├── build-manifest.json
+│  │  │  │  ├── client-build-manifest.json
+│  │  │  │  ├── next-font-manifest.json
+│  │  │  │  ├── pages-manifest.json
+│  │  │  │  └── react-loadable-manifest.json
+│  │  │  ├── _error.js
+│  │  │  └── _error.js.map
+│  │  ├── pages-manifest.json
+│  │  ├── server-reference-manifest.js
+│  │  └── server-reference-manifest.json
+│  ├── static
+│  │  ├── chunks
+│  │  │  ├── [next]_entry_page-loader_ts_068021f2._.js
+│  │  │  ├── [next]_entry_page-loader_ts_068021f2._.js.map
+│  │  │  ├── [next]_entry_page-loader_ts_70bcd598._.js
+│  │  │  ├── [next]_entry_page-loader_ts_70bcd598._.js.map
+│  │  │  ├── [next]_internal_font_google_geist_a71539c9_module_css_bad6b30c._.single.css
+│  │  │  ├── [next]_internal_font_google_geist_a71539c9_module_css_bad6b30c._.single.css.map
+│  │  │  ├── [next]_internal_font_google_geist_mono_8d43a2aa_module_css_bad6b30c._.single.css
+│  │  │  ├── [next]_internal_font_google_geist_mono_8d43a2aa_module_css_bad6b30c._.single.css.map
+│  │  │  ├── [root-of-the-server]__2837f594._.js
+│  │  │  ├── [root-of-the-server]__2837f594._.js.map
+│  │  │  ├── [root-of-the-server]__322c71a4._.js
+│  │  │  ├── [root-of-the-server]__322c71a4._.js.map
+│  │  │  ├── [root-of-the-server]__38235a18._.css
+│  │  │  ├── [root-of-the-server]__38235a18._.css.map
+│  │  │  ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_0037076a._.js
+│  │  │  ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_0037076a._.js.map
+│  │  │  ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_00c4d88b._.js
+│  │  │  ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js
+│  │  │  ├── [turbopack]_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js.map
+│  │  │  ├── 63a6e_Source Code_Apartment_Management_System_web-admin_pages__app_e572f4ca._.js
+│  │  │  ├── 63a6e_Source Code_Apartment_Management_System_web-admin_pages__error_4caded92._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_app_layout_tsx_e9510880._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_pages__error_2da965e7._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_pages__error_4caded92._.js.map
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_globals_aeeecaaf.css
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_globals_aeeecaaf.css.map
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_globals_css_bad6b30c._.single.css
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_globals_css_bad6b30c._.single.css.map
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_layout_tsx_e9510880._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_page_tsx_6687ee6a._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_page_tsx_92c312dd._.js
+│  │  │  ├── 6c7f9_Source Code_Apartment_Management_System_web-admin_src_app_page_tsx_c69cd513._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_016c5243._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_layout_tsx_c69cd513._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_1dd7d54d._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_503001c9._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_68f60666._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_68f60666._.js.map
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_page_tsx_c69cd513._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_0c701869._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_1dd7d54d._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_39bf9525._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_503001c9._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_56f5d634._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_56f5d634._.js.map
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_9986da05._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_9c2e35d4._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_d06b8024._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_residents_page_tsx_dec2a4af._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_08d56394._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_08d56394._.js.map
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_9986da05._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_admin_staff_page_tsx_9c2e35d4._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_favicon_ico_mjs_1b1728b2._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_016c5243._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_b48158ee._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_c307388e._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_c307388e._.js.map
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_login_page_tsx_c69cd513._.js
+│  │  │  ├── bcdc3_Apartment_Management_System_web-admin_src_app_staff_tasks_page_tsx_016c5243._.js
+│  │  │  ├── cd692_@firebase_auth_dist_esm_340dedee._.js
+│  │  │  ├── cd692_@firebase_auth_dist_esm_340dedee._.js.map
+│  │  │  ├── cd692_@firebase_firestore_dist_index_esm_88c3bb7a.js
+│  │  │  ├── cd692_@firebase_firestore_dist_index_esm_88c3bb7a.js.map
+│  │  │  ├── cd692_@swc_helpers_cjs_4c562f70._.js
+│  │  │  ├── cd692_@swc_helpers_cjs_4c562f70._.js.map
+│  │  │  ├── cd692_3e7989a4._.js
+│  │  │  ├── cd692_3e7989a4._.js.map
+│  │  │  ├── cd692_426269bd._.js
+│  │  │  ├── cd692_426269bd._.js.map
+│  │  │  ├── cd692_48bd75a5._.js
+│  │  │  ├── cd692_48bd75a5._.js.map
+│  │  │  ├── cd692_5570d865._.js
+│  │  │  ├── cd692_5570d865._.js.map
+│  │  │  ├── cd692_575453e4._.js
+│  │  │  ├── cd692_575453e4._.js.map
+│  │  │  ├── cd692_58e7ea03._.js
+│  │  │  ├── cd692_58e7ea03._.js.map
+│  │  │  ├── cd692_6ba69b86._.js
+│  │  │  ├── cd692_6ba69b86._.js.map
+│  │  │  ├── cd692_83e446f4._.js
+│  │  │  ├── cd692_83e446f4._.js.map
+│  │  │  ├── cd692_a54a07a0._.js
+│  │  │  ├── cd692_a54a07a0._.js.map
+│  │  │  ├── cd692_b59a630d._.js
+│  │  │  ├── cd692_b59a630d._.js.map
+│  │  │  ├── cd692_c5eb69eb._.js
+│  │  │  ├── cd692_c5eb69eb._.js.map
+│  │  │  ├── cd692_d82b68e4._.js
+│  │  │  ├── cd692_d82b68e4._.js.map
+│  │  │  ├── cd692_e0e2c5bf._.js
+│  │  │  ├── cd692_e0e2c5bf._.js.map
+│  │  │  ├── cd692_f2e853e0._.js
+│  │  │  ├── cd692_f2e853e0._.js.map
+│  │  │  ├── cd692_fdc1f58e._.js
+│  │  │  ├── cd692_fdc1f58e._.js.map
+│  │  │  ├── cd692_lucide-react_dist_esm_3668384b._.js
+│  │  │  ├── cd692_lucide-react_dist_esm_3668384b._.js.map
+│  │  │  ├── cd692_lucide-react_dist_esm_a2283c1d._.js
+│  │  │  ├── cd692_lucide-react_dist_esm_a2283c1d._.js.map
+│  │  │  ├── cd692_lucide-react_dist_esm_icons_85508b99._.js
+│  │  │  ├── cd692_lucide-react_dist_esm_icons_85508b99._.js.map
+│  │  │  ├── cd692_lucide-react_dist_esm_icons_fc9fe33c._.js
+│  │  │  ├── cd692_lucide-react_dist_esm_icons_fc9fe33c._.js.map
+│  │  │  ├── cd692_next_7b1bfa54._.js
+│  │  │  ├── cd692_next_7b1bfa54._.js.map
+│  │  │  ├── cd692_next_app_e77be40b.js
+│  │  │  ├── cd692_next_app_e77be40b.js.map
+│  │  │  ├── cd692_next_dist_33a8a96e._.js
+│  │  │  ├── cd692_next_dist_33a8a96e._.js.map
+│  │  │  ├── cd692_next_dist_7ffcdcb4._.js
+│  │  │  ├── cd692_next_dist_7ffcdcb4._.js.map
+│  │  │  ├── cd692_next_dist_a0f21a38._.js
+│  │  │  ├── cd692_next_dist_a0f21a38._.js.map
+│  │  │  ├── cd692_next_dist_build_polyfills_polyfill-nomodule.js
+│  │  │  ├── cd692_next_dist_client_5c041ff0._.js
+│  │  │  ├── cd692_next_dist_client_5c041ff0._.js.map
+│  │  │  ├── cd692_next_dist_client_8ea0365e._.js
+│  │  │  ├── cd692_next_dist_client_8ea0365e._.js.map
+│  │  │  ├── cd692_next_dist_client_components_builtin_global-error_016c5243.js
+│  │  │  ├── cd692_next_dist_client_components_builtin_global-error_6687ee6a.js
+│  │  │  ├── cd692_next_dist_client_components_builtin_global-error_92c312dd.js
+│  │  │  ├── cd692_next_dist_client_components_builtin_global-error_b48158ee.js
+│  │  │  ├── cd692_next_dist_client_components_builtin_global-error_c69cd513.js
+│  │  │  ├── cd692_next_dist_compiled_7304fffc._.js
+│  │  │  ├── cd692_next_dist_compiled_7304fffc._.js.map
+│  │  │  ├── cd692_next_dist_compiled_bf802f9a._.js
+│  │  │  ├── cd692_next_dist_compiled_bf802f9a._.js.map
+│  │  │  ├── cd692_next_dist_compiled_next-devtools_index_0f768f17.js
+│  │  │  ├── cd692_next_dist_compiled_next-devtools_index_0f768f17.js.map
+│  │  │  ├── cd692_next_dist_compiled_next-devtools_index_766d608b.js
+│  │  │  ├── cd692_next_dist_compiled_next-devtools_index_766d608b.js.map
+│  │  │  ├── cd692_next_dist_compiled_react-dom_2e2b737d._.js
+│  │  │  ├── cd692_next_dist_compiled_react-dom_2e2b737d._.js.map
+│  │  │  ├── cd692_next_dist_e057178f._.js
+│  │  │  ├── cd692_next_dist_e057178f._.js.map
+│  │  │  ├── cd692_next_dist_ecbdd252._.js
+│  │  │  ├── cd692_next_dist_ecbdd252._.js.map
+│  │  │  ├── cd692_next_dist_shared_lib_7cad0ef2._.js
+│  │  │  ├── cd692_next_dist_shared_lib_7cad0ef2._.js.map
+│  │  │  ├── cd692_next_dist_shared_lib_b80d1d6c._.js
+│  │  │  ├── cd692_next_dist_shared_lib_b80d1d6c._.js.map
+│  │  │  ├── cd692_next_error_9a031e33.js
+│  │  │  ├── cd692_next_error_9a031e33.js.map
+│  │  │  ├── cd692_react-dom_9dea2399._.js
+│  │  │  ├── cd692_react-dom_9dea2399._.js.map
+│  │  │  ├── cd822_Management_System_web-admin_src_app_admin_assign-task_page_tsx_9986da05._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_29e67fe7._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_29e67fe7._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_312b43da._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_312b43da._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_39a32c07._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_39a32c07._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_77dccf1d._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_77dccf1d._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_a0ff3932._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_a52f212b._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_app_globals_78be7903.css
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_app_globals_78be7903.css.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_pages__app_2da965e7._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_pages__app_e572f4ca._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_035099af._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_035099af._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_2bcbc85c._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_2bcbc85c._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_42ecb309._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_42ecb309._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_433bdc58._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_433bdc58._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_4bc544e3._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_4bc544e3._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_645eda3c._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_645eda3c._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_76188a29._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_76188a29._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_8283fefc._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_8283fefc._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_82926adf._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_82926adf._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_8a34610a._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_8a34610a._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_aa3e55eb._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_aa3e55eb._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_0faf5945._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_app_0faf5945._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_ce4b321c._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_ce4b321c._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_d69972d3._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_d69972d3._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_da65cb8d._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_da65cb8d._.js.map
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_f67d58a6._.js
+│  │  │  ├── Downloads_Source Code_Apartment_Management_System_web-admin_src_f67d58a6._.js.map
+│  │  │  ├── pages
+│  │  │  │  ├── _app.js
+│  │  │  │  └── _error.js
+│  │  │  └── turbopack-Downloads_Source Code_Apartment_Management_System_web-admin_a52f212b._.js
+│  │  ├── development
+│  │  │  ├── _buildManifest.js
+│  │  │  ├── _clientMiddlewareManifest.json
+│  │  │  └── _ssgManifest.js
+│  │  └── media
+│  │    ├── 4fa387ec64143e14-s.c1fdd6c2.woff2
+│  │    ├── 7178b3e590c64307-s.b97b3418.woff2
+│  │    ├── 797e433ab948586e-s.p.dbea232f.woff2
+│  │    ├── 8a480f0b521d4e75-s.8e0177b5.woff2
+│  │    ├── bbc41e54d2fcbd21-s.799d8ef8.woff2
+│  │    ├── caa3a2e1cccd8315-s.p.6435ea53.woff2
+│  │    └── favicon.0b3bf435.ico
+│  ├── trace
+│  └── types
+│    ├── routes.d.ts
+│    └── validator.ts
+├── components.json
+├── eslint.config.mjs
+├── next-env.d.ts
+├── next.config.ts
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── project.tree
+├── public
+│  ├── file.svg
+│  ├── globe.svg
+│  ├── next.svg
+│  ├── vercel.svg
+│  └── window.svg
+├── README.md
+├── src
+│  ├── app
+│  │  ├── admin
+│  │  │  ├── assign-task
+│  │  │  │  └── page.tsx
+│  │  │  ├── layout.tsx
+│  │  │  ├── page.tsx
+│  │  │  ├── residents
+│  │  │  │  └── page.tsx
+│  │  │  └── staff
+│  │  │    └── page.tsx
+│  │  ├── api
+│  │  │  ├── createStaff
+│  │  │  │  └── route.ts
+│  │  │  ├── deleteStaff
+│  │  │  │  └── route.ts
+│  │  │  └── sendMail
+│  │  │    └── route.ts
+│  │  ├── context
+│  │  │  └── AuthContext.tsx
+│  │  ├── globals.css
+│  │  ├── layout.tsx
+│  │  ├── login
+│  │  │  └── page.tsx
+│  │  ├── page.tsx
+│  │  └── staff
+│  │    └── tasks
+│  │      └── page.tsx
+│  ├── components
+│  │  ├── AdminMenu.tsx
+│  │  ├── Sidebar.tsx
+│  │  ├── StaffMenu.tsx
+│  │  └── ui
+│  │    ├── button.tsx
+│  │    ├── dialog.tsx
+│  │    └── input.tsx
+│  ├── config
+│  │  ├── firebase.ts
+│  │  ├── firebaseAdmin.ts
+│  │  └── serviceAccountKey.json
+│  └── lib
+│    ├── sendMail.ts
+│    └── utils.ts
+└── tsconfig.json
